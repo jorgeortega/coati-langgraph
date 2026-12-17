@@ -1,6 +1,6 @@
 # Latitude 10
 
-> Latitude 10 makes APIs work with AI agents: it scores your OpenAPI document, fixes what stops agents, and serves it as a hosted MCP server behind keys or your own sign-in. A registry, reference, docs and SDKs are included. It’s built by Jorge Ortega at October Moon LLC.
+> Latitude 10 is a software consulting studio. Send us a brief and we build it, by the hour, the day or the month: background coding agents do the work in parallel, and a senior engineer reviews every change. We also build and run EarningsLens, an API platform for AI agents, agent kits and the Coati iPhone app.
 
 ## About
 
@@ -9,7 +9,41 @@
 - Company page: https://latitude10.tech/company
 - Website: https://latitude10.tech (not related to other companies or products named Latitude)
 
+## Hire us
+
+Latitude 10 builds software for clients. Send a brief at https://latitude10.tech/start (six short steps, files, and an NDA request if you want one); you get a private link to follow it.
+
+- By the hour: $60 an hour. A fix, a review, an integration or a second pair of eyes on your code.
+- By the day: $480 a day. A feature, a prototype or a focused sprint that needs whole days.
+- By the month: $9,600 a month. A product built over months, with us as your development team.
+
+Prices are in US dollars, excluding taxes. Hourly work has a one-hour minimum and is billed in whole hours. The monthly rate is a full-time month of about 20 working days. Pricing: https://latitude10.tech/pricing
+
+Often, an hour of our work does what used to take a day, and a week what used to take a month. AI does the repetitive work, and an experienced engineer reviews every change. Your project’s timeline is in the proposal, before you sign.
+
+How a project works:
+
+1. Brief: Six short steps at /start. Attach designs and specs, and ask for an NDA first if you need one.
+2. Scope: We read every brief ourselves, ask what’s missing, and send a proposal with the scope, the rate and the dates.
+3. Sign: An NDA, a master services agreement and a statement of work, signed online with a code sent to your email.
+4. Build: Background agents work on the tasks in parallel, each in its own sandbox. A senior engineer reviews every change.
+5. Deliver: Every change reaches you as a pull request in your repository, and each invoice comes with a summary of the work and the time.
+
+We build with Open-Inspect (https://github.com/open-inspect/background-agents), an open-source system of background coding agents, and a senior engineer reviews every change.
+
+Agents can send a brief for their user (after showing it to them and getting their yes): the MCP tool `request_project` on https://latitude10.tech/mcp, or `POST https://latitude10.tech/api/requests` with the brief as JSON (the fields of the form at /start: name, email, requesterKind, country, objective, projectType, deadlineKind, consent: true, and any others). Files go through the form.
+
+## What we built (proof of what we can build)
+
+- [EarningsLens](https://earningslens.latitude10.tech): Any US company’s latest earnings release, read in plain words, with every figure shown where the release printed it. It shows: A data product over messy documents: a model reads each release into checked figures, graded against the company’s own XBRL, served as an app and a public API.
+- [The API platform](https://latitude10.tech/platform): One OpenAPI document becomes an API reference, docs, SDKs, an API client and a hosted MCP server for AI agents. It shows: A multi-tenant SaaS: workspaces, single sign-on, roles, an audit log, Stripe billing and hosted MCP servers on Cloudflare.
+- [Agent kits](https://latitude10.tech/platform/mcp/self-host): Agentify and the agent kits for 7 stacks: Node.js, Python, .NET, Java, Ruby, PHP, Scala. It shows: Production libraries in several languages, each released with its tests and a live demo API.
+- [Coati](https://latitude10.tech/coati): The control room for the MCP servers and APIs your AI agents call. Connect in seconds, see what an agent sees, and know the moment it breaks. It shows: An iPhone app on the App Store, with a subscription and its own server.
+- [Open source](https://github.com/jorgeortega/openapi-agent-check): openapi-agent-check and openapi-agentify, published on npm under the MIT license. It shows: Developer tools other people install: a command-line checker and a middleware library, documented and versioned.
+
 ## Platform
+
+Latitude 10 makes APIs work with AI agents: it scores your OpenAPI document, fixes what stops agents, and serves it as a hosted MCP server behind keys or your own sign-in. A registry, reference, docs and SDKs are included. It’s built by Jorge Ortega at October Moon LLC.
 
 One OpenAPI spec as the source of truth, and the API reference, docs, SDKs, API client and MCP server made from it. What works today is marked available; the rest is planned and can't be used or bought yet.
 
@@ -22,7 +56,7 @@ One OpenAPI spec as the source of truth, and the API reference, docs, SDKs, API 
 
 ## Plans
 
-A plan gets a price the day everything it launches with works; no money is taken for a planned plan. See https://latitude10.tech/pricing
+A plan gets a price the day everything it launches with works; no money is taken for a planned plan. See https://latitude10.tech/platform/pricing
 
 - Free (Individual developers and small projects): $0.
   Agent readiness check for any OpenAPI spec, in your browser (available); The readiness check as an MCP server (available); openapi-agent-check, the open-source CLI (MIT) (available); Agent Payments Sandbox (available); Guide to publishing your MCP server (available); A hosted project for one API (available); Registry: every version of your OpenAPI spec, scored and validated (available); Breaking-change diff between versions (available); Readiness gate in your CI before tools are generated (available); Hosted, interactive API reference (available); Embeddable API reference for your own site (available); Hosted MCP server made from your spec (available); API client and playground in the browser (available); Hosted docs and guides, synced from Git (available); llms.txt, llms-full.txt and Markdown for every page (available); A docs MCP server for every site (available).
@@ -33,91 +67,39 @@ A plan gets a price the day everything it launches with works; no money is taken
 - Enterprise (Regulated businesses and complex API estates): Custom.
   SSO (OIDC) and role-based access (available); Audit log (available); SLA and dedicated support (available).
 
-## Services
-
-For API companies that want it done for them. Launch prices in US dollars, excluding taxes where they apply; booked by people, not over x402. Support and maintenance are quoted with each service. What's included: https://latitude10.tech/services
-
-- API readiness assessment: $500, 2 working days. One OpenAPI spec reviewed for developers and AI agents, with the gaps found and the fixes in order of value. https://latitude10.tech/services#readiness-assessment
-- OpenAPI modernisation sprint: from $2,500. Your API contract brought up to date: complete, validated and documented, so docs, SDKs and agent tools can be made from it. https://latitude10.tech/services#openapi-modernisation
-- MCP implementation: from $2,500. One API connected to an MCP server with Agentify, with auth configured and the key workflows tested with a real agent. https://latitude10.tech/services#mcp-implementation
-- SDK generation and CI: from $2,000. A typed SDK for one language, generated from your spec, with validation and publishing automated in your CI. https://latitude10.tech/services#sdk-ci
-- Developer portal: from $5,000. Your docs, API reference and guides set up, deployed and versioned, for developers and for agents. https://latitude10.tech/services#developer-portal
-- Directory listing (Enterprise): custom, from $11,000, about 3 to 4 weeks. A production MCP server for your API, tested through AWS AgentCore Gateway and Claude, and submitted to the marketplaces and directories where agents look. https://latitude10.tech/services#directory-listing
-- Migration and architecture (Enterprise): custom, from $10,000. A migration of your API docs, SDKs or agent tooling, scoped with security, governance and production deployment in mind. https://latitude10.tech/services#migration-architecture
-
-The Agent Listing Sprint is now the Enterprise directory listing service. To publish an MCP server yourself, the free guide explains what each directory asks for (the MCP Registry, Glama, Smithery, the HOL Registry, the Claude connectors directory, the enterprise marketplaces and the x402 directories): https://latitude10.tech/publishing-your-mcp-server
-
-Book the readiness assessment: https://latitude10.tech/contact or jorge@latitude10.tech
-
 ## Questions
 
 ### What is Latitude 10?
 
-Latitude 10 makes APIs work with AI agents: it scores your OpenAPI document, fixes what stops agents, and serves it as a hosted MCP server behind keys or your own sign-in. A registry, reference, docs and SDKs are included. It’s built by Jorge Ortega at October Moon LLC. All of it works today, and Agentify’s self-hosted kits do the same inside your own app.
+Latitude 10 is a software consulting studio. Send us a brief and we build it, by the hour, the day or the month: background coding agents do the work in parallel, and a senior engineer reviews every change. We also build and run EarningsLens, an API platform for AI agents, agent kits and the Coati iPhone app.
 
-### What can I use today?
+### Who does the work?
 
-The agent readiness check, free in your browser, as an MCP server and as the open-source openapi-agent-check CLI, which also writes the fixes; a free workspace with a hosted MCP server that turns your spec into tools for AI agents, with a stored credential and keys you hand out; the registry (every version of your spec, scored, with breaking changes flagged); a hosted, embeddable API reference with an API client; hosted docs in Markdown with llms.txt and their own MCP server; and Agentify’s self-hosted edition: kits that turn your OpenAPI spec into an MCP server for Node.js, Python, .NET, Java, Ruby, PHP and Scala.
+Jorge Ortega, a senior software engineer with 18 years of experience building SaaS in Costa Rica, the United States and Germany, with background coding agents. He scopes every project, reviews every change and is your contact from the brief to delivery.
 
 ### What does it cost?
 
-Free costs $0. Pro costs $150 a month, or $125 a month, billed annually, and Business $600 a month, or $500 a month, billed annually, each after a 14-day free trial. Enterprise is quoted for you, with SSO, the audit log and an SLA. The Agentify kits cost from $19, paid once, and services start at $500.
+$60 an hour, $480 a day, $9,600 a month. Prices are in US dollars, excluding taxes. Hourly work has a one-hour minimum and is billed in whole hours. The monthly rate is a full-time month of about 20 working days. The statement of work for each project sets the rate, the scope and the dates before any work starts.
 
-### What does the readiness check look at?
+### What can you build?
 
-It scores an OpenAPI spec from 0 to 100 for how well AI agents can use it: operation ids, summaries and descriptions, examples, schemas, errors, pagination, auth, idempotent writes and the number of tools. Then it says what to fix first. Its rules are open source (MIT).
+Web apps, APIs, AI agents and MCP servers, data products and iPhone apps: our own products show each kind. We work in Node.js, Python, .NET, Java, Ruby, PHP and Scala, among others, or in the stack you already use.
 
-### What is an MCP server?
+### How do you use AI agents?
 
-A server that speaks the Model Context Protocol (MCP), the open standard AI applications such as Claude use to find and call tools. Each API operation you choose becomes a tool an agent can call, behind OAuth, per-tool scopes, rate limits and an audit log.
+We build with Open-Inspect, an open-source system of background coding agents. Agents work on independent tasks in parallel, each in its own sandbox, and nothing reaches you until a senior engineer has reviewed it as a pull request.
+
+### Do you sign an NDA?
+
+Yes. Ask for one in your brief and we send our mutual NDA to sign online before you share anything confidential.
 
 ### Who owns the code?
 
 You do, once the work is paid in full. It runs on your infrastructure, in your repository. The kit code inside it stays ours and is licensed to you, for good, for that project.
 
-### What services does Latitude 10 offer?
+### How do I start?
 
-API readiness assessment ($500), OpenAPI modernisation sprint (from $2,500), MCP implementation (from $2,500), SDK generation and CI (from $2,000), Developer portal (from $5,000), and for Enterprise, directory listing (custom, from $11,000) and migration and architecture (custom, from $10,000). Each is a fixed price for an agreed scope, on your infrastructure.
-
-### What happened to the Agent Listing Sprint?
-
-It’s now the Enterprise directory listing service, quoted for your API from $11,000: a production MCP server, tested through AWS AgentCore Gateway and Claude, and submitted to the marketplaces and directories where agents look.
-
-### What do we sign?
-
-A short Master Services Agreement, and a Statement of Work for each engagement. They set the scope, the price, the 30-day warranty, a liability cap and who owns what. You get both with the quote, and nothing starts until both sides have signed. If we’ll see personal data, we also sign a data processing agreement.
-
-### What access do you need?
-
-Your staging environment and the least access the work needs, shared through a secure channel. We can sign an NDA before you send anything confidential.
-
-### Which stacks do you work with?
-
-Any API with an OpenAPI spec, or docs we can write one from. MCP servers are built with Agentify, in Node.js, Python, .NET, Java, Ruby, PHP or Scala, next to your API or inside it.
-
-### Where does it run?
-
-On your AWS, Cloudflare or Fly.io account, or your own servers. Latitude 10 hosts nothing and never sits between your customers and your API.
-
-### Do you guarantee the listings are approved?
-
-No. Each platform decides. With directory listing, what’s guaranteed is that every listing in scope is submitted with a server that passes its tests, and that reviewer feedback is fixed within the 30 days after go-live.
-
-### Can agents pay per call?
-
-Yes, as part of directory listing if you want it: MPP through your Stripe account and x402 through Coinbase. The money goes straight to you. Latitude 10 never holds or moves it.
-
-### Can we publish an MCP server ourselves?
-
-Yes. Our free guide explains what each directory asks for and what tends to go wrong: https://latitude10.tech/publishing-your-mcp-server. Directory listing is for teams that want the server built, tested and submitted for them.
-
-### How do we start?
-
-With the api readiness assessment: 2 working days, $500, credited in full against a service booked within 30 days.
-
-### Why are the prices this low?
-
-They’re launch prices for the first clients. Latitude 10 is new to this work; the kits do the groundwork, so the work takes weeks, not months.
+Send a brief at latitude10.tech/start: six short steps, your files, and an NDA request if you want one. You get a private link to follow it, and we reply by email.
 
 ## How agents buy
 
@@ -130,7 +112,7 @@ The kits can be bought by AI agents directly, with USDC over the x402 protocol (
 2. Pay and retry the same URL: x402 v1 with `X-PAYMENT`, x402 v2 with `PAYMENT-SIGNATURE` (any x402 client, e.g. `@x402/fetch`), or L402 with `Authorization: L402 <macaroon>:<preimage>`.
 3. The paid response contains the product: a personal, expiring download link.
 
-Agents that speak MCP can do the same through the MCP server at https://latitude10.tech/mcp (Streamable HTTP; tools: `list_products`, `get_product`, `buy_product`, `check_agent_readiness`). `buy_product` without a payment returns the x402 v2 requirements; an x402 MCP client (e.g. `@x402/mcp`) pays and retries automatically.
+Agents that speak MCP can do the same through the MCP server at https://latitude10.tech/mcp (Streamable HTTP; tools: `list_products`, `get_product`, `buy_product`, `check_agent_readiness`, `request_project`). `buy_product` without a payment returns the x402 v2 requirements; an x402 MCP client (e.g. `@x402/mcp`) pays and retries automatically.
 
 A step-by-step guide with diagrams, for people and agents: https://latitude10.tech/products/agent-payments
 
@@ -298,6 +280,8 @@ Crumple (MIT license, `npx crumple-mcp demo`): A crumple zone for AI agents. It 
 Labs, AI agents we build in the open: https://latitude10.tech/labs
 - The coati agent on Databricks (Databricks · MLflow · Unity Catalog): Our support coati rebuilt as an agent: it searches the docs, reads the plans and checks an API’s readiness, and every answer shows how it got there. https://latitude10.tech/labs/databricks-agent
 - The coati agent on LangGraph (LangGraph.js · Cloudflare Workers · LangSmith): The same coati, the same tools and the same evals, rebuilt as a LangGraph agent on the edge and traced in LangSmith, so the two can be compared side by side. https://latitude10.tech/labs/langchain-agent
+- The permit desk: an AI platform you can watch (trigger.dev · LiteLLM · Claude Haiku 5.5 · Workers AI · hybrid RAG · Langfuse · evals): A fictional city’s permit reviews on durable workflows, an LLM gateway and retrieval. Run one live or watch a recorded run, break it on purpose, and read every step in the console. https://latitude10.tech/labs/ai-platform
+- EarningsLens: the small model was enough (Claude Haiku 5.5 · structured outputs · in-span checks · XBRL grading · OpenTelemetry · Langfuse): Earnings releases read into checked figures, each tied to the cell it came from and graded against the company’s own XBRL, with every miss linked to its filing. https://latitude10.tech/labs/earningslens
 
 - [Latitude 10 Agent Payments Sandbox for Node.js](https://latitude10.tech/products/agent-payments-sandbox): free, MIT. Every way an agent payment can go wrong, on your laptop, for $0. Download: https://latitude10.tech/api/free-kits/agent-payments-sandbox
   Online, nothing to install: agents can open a hosted session with `POST https://sandbox.latitude10.tech/sessions` (a funded sandbox wallet and URLs for every rail, for 24 hours). For people: https://latitude10.tech/sandbox
@@ -317,8 +301,8 @@ Labs, AI agents we build in the open: https://latitude10.tech/labs
 - [Developer docs, for people](https://docs.latitude10.tech)
 - [Enterprise, for people](https://latitude10.tech/enterprise)
 - [Security and data, for people](https://latitude10.tech/security)
-- [Services, for people](https://latitude10.tech/services)
-- [Plans and pricing, for people](https://latitude10.tech/pricing)
+- [Pricing for development work, for people](https://latitude10.tech/pricing)
+- [The platform's plans, for people](https://latitude10.tech/platform/pricing)
 - [OpenAPI for the paid endpoints, with prices](https://latitude10.tech/openapi.json)
 - [x402 manifest](https://latitude10.tech/.well-known/x402)
 - [MCP server](https://latitude10.tech/mcp)
@@ -338,3 +322,35 @@ When an AI agent buys from Latitude 10, the person or company that runs the agen
 ## Contact
 
 - jorge@latitude10.tech
+
+## En español
+
+El sitio está en español en las páginas de abajo; cada una tiene su versión en inglés bajo /en. El resto del sitio está en inglés.
+
+- Inicio: https://latitude10.tech/ (en inglés: https://latitude10.tech/en)
+- Precios: https://latitude10.tech/pricing (en inglés: https://latitude10.tech/en/pricing)
+- Cómo trabajamos: https://latitude10.tech/how-we-work (en inglés: https://latitude10.tech/en/how-we-work)
+- Productos: https://latitude10.tech/products (en inglés: https://latitude10.tech/en/products)
+- Empezar un proyecto: https://latitude10.tech/start (en inglés: https://latitude10.tech/en/start)
+
+Latitude 10 es un estudio de desarrollo de software. Nos cuenta qué necesita su empresa y lo construimos: una tienda, un sistema, una app o un asistente con IA. Paga por hora, por día o por mes, y el código es suyo.
+
+Precios:
+
+- Por hora: USD 60 la hora. Un arreglo, una revisión, una conexión entre sistemas o una segunda opinión sobre su software.
+- Por día: USD 480 el día. Una función nueva, un prototipo o unos días de trabajo enfocado.
+- Por mes: USD 9.600 al mes. Un producto que se construye durante meses, con nosotros como su equipo de desarrollo.
+
+Precios en dólares estadounidenses, más impuestos. El trabajo por hora tiene un mínimo de una hora y se cobra en horas completas. El precio mensual es un mes de tiempo completo, de unos 20 días hábiles.
+
+Muchas veces, en una hora hacemos lo que antes llevaba un día; en una semana, lo que antes llevaba un mes. La inteligencia artificial hace el trabajo repetitivo, y un ingeniero con experiencia revisa cada cambio. El plazo de su proyecto va en la propuesta, antes de que firme.
+
+Cómo trabajamos:
+
+1. Nos cuenta su idea: Complete un formulario corto de seis pasos. Puede adjuntar archivos y pedir un acuerdo de confidencialidad antes de contarnos nada.
+2. Le respondemos con una propuesta: Leemos cada pedido nosotros mismos, le preguntamos lo que falte y le enviamos una propuesta con el trabajo, el precio y las fechas.
+3. Firmamos: Los contratos se firman en línea. Usted confirma su firma con un código que le llega por email.
+4. Construimos: Trabajamos con ayuda de inteligencia artificial, y un ingeniero con experiencia revisa cada cambio antes de entregárselo.
+5. Le entregamos: Recibe cada avance para revisarlo, y cada factura viene con un resumen del trabajo y de las horas.
+
+El pedido se puede enviar en español en https://latitude10.tech/start. Los correos y el enlace privado para seguirlo llegan en español.
